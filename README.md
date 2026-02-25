@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hello everyone!
+My name is Marouchka Heck. I'm a bachelor student in Chemistry and Chemical engineering at **EPFL**. :test_tube:🥼:dna:
+
+How to reach me 📫:
+✉️ marouchka.heck@epfl.ch
 
 <!--
 **marouchkaheck/marouchkaheck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
