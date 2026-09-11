@@ -1,5 +1,5 @@
 ## Hello everyone!
-My name is Marouchka Heck. I'm a bachelor student in Chemistry and Chemical engineering at **EPFL**. :test_tube:🥼:dna:
+My name is Marouchka Heck. I'm a third year bachelor student in Chemistry and Chemical engineering at **EPFL**. :test_tube:🥼:dna:
 
 How to reach me 📫:
 ✉️ marouchka.heck@epfl.ch
